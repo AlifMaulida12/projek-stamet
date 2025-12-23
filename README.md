@@ -1,3 +1,60 @@
+# 🌦️ Sistem Inventaris Alat Meteorologi Berbasis Web
+
+![Laravel](https://img.shields.io/badge/Laravel-EF3B2D?style=flat&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+## 📌 Deskripsi
+Sistem Inventaris Alat ini dikembangkan dalam **Project Magang Kerja Industri (MKI)** di **Stasiun Meteorologi BMKG Banyuwangi** pada **Semester 7**.
+
+Aplikasi berbasis web ini bertujuan untuk membantu pengelolaan data inventaris alat meteorologi agar lebih **terstruktur, terdokumentasi, dan mudah diakses**, serta mendukung proses pengecekan kondisi alat secara berkala.
+
+---
+
+## 🏢 Informasi Magang
+- **Instansi** : Stasiun Meteorologi BMKG Banyuwangi  
+- **Jenis Kegiatan** : Magang Kerja Industri (MKI)  
+- **Waktu Pelaksanaan** : Semester 7  
+
+---
+
+## 🎯 Tujuan
+- Mengelola data inventaris alat secara terpusat
+- Mencatat dan memantau kondisi alat meteorologi
+- Menyajikan laporan pengecekan alat berdasarkan periode
+- Mengatur hak akses pengguna melalui sistem admin
+
+---
+
+## ✨ Fitur Utama
+- Pengelolaan data alat
+- Pengelolaan kategori alat
+- Pencatatan dan pengecekan kondisi alat
+- Laporan hasil pengecekan berdasarkan periode mingguan
+- Manajemen hak akses pengguna (admin)
+
+---
+
+## 🛠️ Teknologi
+- **Framework** : Laravel  
+- **UI** : Bootstrap  
+- **Client-side** : JavaScript  
+- **Database** : MySQL  
+- **Tools** : GitHub, Visual Studio Code  
+
+---
+
+## 👨‍💻 Peran Saya
+Sebagai **pengembang sistem**, dengan tanggung jawab:
+- Analisis kebutuhan sistem
+- Perancangan sistem dan database
+- Implementasi fitur aplikasi
+- Pengujian fungsional sistem
+
+---
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
